@@ -36,7 +36,7 @@ All meeting recordings and AI summaries can be found at [app.lfx.dev](https://ap
 
 Join the public working group [mailing list](https://lists.aaif.io/g/wg-agent-context-memory): wg-agent-context-memory@lists.aaif.io
 
-Reach out in the working group's channel on the public AAIF Discord server. New to the AAIF Discord Server? [Join here](https://discord.com/invite/9zTwngHAMy).
+Reach out on the public Working Group [Discord channel](https://discord.gg/FxYXzwVJ4). New to the AAIF Discord Server? [Join here](https://discord.com/invite/9zTwngHAMy).
 
 Need help? email: support@aaif.io.
 

@@ -4,7 +4,7 @@ Welcome to the Agentic AI Foundation (AAIF) Agent Context and Memory Working Gro
 
 ## Start here
 
-1. Join the public [AAIF Discord server](https://discord.com/invite/9zTwngHAMy) and find the Agent Context and Memory channel.
+1. Join the public [AAIF Discord server](https://discord.com/invite/9zTwngHAMy) and the [Agent Context and Memory Discord channel](https://discord.gg/FxYXzwVJ4).
 2. Join the working group in [LFX](https://app.lfx.dev) and the public [mailing list](https://lists.aaif.io/g/wg-agent-context-memory).
 3. Read the [working group proposal](https://github.com/aaif/working-group-proposals/issues/5).
 4. Watch the [README](README.md#meetings) for the meeting time, which is set at the January kickoff.
@@ -21,7 +21,7 @@ LFX stores meeting artifacts:
 3. Select **Past Meetings**, then find the Agent Context and Memory meeting by date.
 4. Open the available recording, transcript, or AI summary.
 
-If an expected artifact is missing, ask in Discord or contact [support@aaif.io](mailto:support@aaif.io).
+If an expected artifact is missing, ask in the Discord channel or contact [support@aaif.io](mailto:support@aaif.io).
 
 ## Repository contributions
 
