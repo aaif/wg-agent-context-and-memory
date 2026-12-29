@@ -13,7 +13,7 @@ This file tracks proposed Agent Context and Memory Working Group presentations a
 
 | Topic | Owner | Desired outcome | Status |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| Five memory test cases that any memory system can run | Anas Khan (@anxkhn) | Design feedback, then a follow-up issue | Proposed |
 
 ## Open discussion items
 
@@ -21,3 +21,6 @@ This file tracks proposed Agent Context and Memory Working Group presentations a
 | --- | --- | --- | --- |
 | Set the meeting time and hold the kickoff | Chairs | Recurring meeting in LFX | Not started |
 | Draft the working group charter from the simplified template | Chairs | Charter PR open for TC review | Not started |
+| Relationship between our interoperability deliverable and the Open Memory Protocol | Anas Khan (@anxkhn) to write up the options | A documented decision in the charter | Proposed |
+| Minimum evidence for a memory evaluation claim | Anas Khan (@anxkhn) | A charter objective with a target date and a definition of done | Proposed |
+| Definition of "two independent implementations" | Anas Khan (@anxkhn) | A definition of done for the reference implementation objective | Proposed |
